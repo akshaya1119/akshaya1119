@@ -20,7 +20,7 @@
 <br/><br/>
 
 <!-- 🪪 NINJA REGISTRATION + MISSION DASHBOARD -->
-<img src="./ninja-id.svg?v=2" alt="Ninja registration card and live GitHub dashboard" width="100%"/>
+<img src="./ninja-id.svg?v=3" alt="Ninja registration card and live GitHub dashboard" width="100%"/>
 
 <br/><br/>
 
@@ -55,11 +55,10 @@
 <br/><br/>
 
 <!-- 💌 JOIN THE SQUAD -->
-<img src="./connect.svg?v=2" alt="Let's connect" width="100%"/>
+<img src="./connect.svg?v=3" alt="Let's connect" width="100%"/>
 
 <a href="https://github.com/akshaya1119"><img src="https://img.shields.io/badge/GitHub-ff7a1a?style=for-the-badge&logo=github&logoColor=0b0d13" alt="GitHub"/></a>
 <a href="mailto:akshayamishraofficial@gmail.com"><img src="https://img.shields.io/badge/Email-e2383f?style=for-the-badge&logo=gmail&logoColor=0b0d13" alt="Email"/></a>
-<a href="tel:+919455689465"><img src="https://img.shields.io/badge/Phone-c77dff?style=for-the-badge&logo=whatsapp&logoColor=0b0d13" alt="Phone"/></a>
 
 <br/><br/>
 
